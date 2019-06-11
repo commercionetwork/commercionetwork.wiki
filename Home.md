@@ -252,4 +252,4 @@ $ curl -s -k http://localhost:1317/auth/accounts/cosmos153eu7p9lpgaatml7ua2vvgl8
 We will need those data later, specially the `address`, `account_nummber` and `sequence` values.
 
 ### Requests
-All the requests examples can be found inside the [documentation](https://documenter.getpostman.com/view/3509480/Rzfnk6c7). 
+All the requests examples can be found inside the [documentation](https://documenter.getpostman.com/view/6111834/S1TbSaDM?version=latest). 
